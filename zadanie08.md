@@ -15,8 +15,8 @@ https://github.com/HeavePL/breach-checker/actions/runs/48793860879/job/150013716
 
 # zadanie 2
 
-nieudane uruchomienie: 
+nieudane uruchomienie: https://github.com/HeavePL/breach-checker/actions/runs/48796166106
 
-udane uruchomienie: 
+udane uruchomienie: https://github.com/HeavePL/breach-checker/actions/runs/48796205916
 
 # zadanie 3
